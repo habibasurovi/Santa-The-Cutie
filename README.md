@@ -4,8 +4,7 @@
 
 Santa the Cutie is a festive, Christmas-themed browser game where Santa embarks on a holiday delivery adventure. Help Santa deliver gifts and coal to the right houses, collect cookies, avoid mischievous Snow Goblins, and survive until the end of the countdown!
 
-🎮 **Play Now:** [Santa the Cutie]((https://habibasurovi.github.io/Santa-The-Repository/))
-
+🎮 **Play Now:** [Santa the Cutie](https://habibasurovi.github.io/Santa-The-Repository/)
 ---
 
 ## 🎄 About the Game
